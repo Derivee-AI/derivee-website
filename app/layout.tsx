@@ -5,6 +5,7 @@ import {
   Bodoni_Moda,
   Geist,
   Geist_Mono,
+  Outfit,
   Source_Serif_4,
   Space_Mono,
 } from "next/font/google";
@@ -27,6 +28,13 @@ const geist = Geist({
 const geistMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-geist-mono",
+  display: "swap",
+});
+
+const outfit = Outfit({
+  subsets: ["latin"],
+  weight: "600",
+  variable: "--font-outfit",
   display: "swap",
 });
 
@@ -60,12 +68,20 @@ const spaceMono = Space_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://derivee.xyz"),
-  title: "Derivée - Pricing Naira risk",
+  title: "Derivatives | Money Markets | Multi Asset Funds",
   description:
     "Market pricing and bespoke solutions for institutional counterparties. A Lagos-based desk working across Naira markets.",
   applicationName: "Derivée",
   category: "finance",
-  keywords: ["Derivée", "Lagos", "Naira markets", "institutional"],
+  keywords: [
+    "Derivée",
+    "Lagos",
+    "Naira markets",
+    "derivatives",
+    "money markets",
+    "multi asset funds",
+    "institutional",
+  ],
   authors: [{ name: "Derivée" }],
   creator: "Derivée",
   robots: { index: true, follow: true },
@@ -75,13 +91,13 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: "https://derivee.xyz",
     siteName: "Derivée",
-    title: "Derivée - Pricing Naira risk",
+    title: "Derivatives | Money Markets | Multi Asset Funds",
     description:
       "Market pricing and bespoke solutions for institutional counterparties.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Derivée - Pricing Naira risk",
+    title: "Derivatives | Money Markets | Multi Asset Funds",
     description:
       "Market pricing and bespoke solutions for institutional counterparties.",
   },
@@ -104,6 +120,7 @@ export default function RootLayout({
           sourceSerif.variable,
           geist.variable,
           geistMono.variable,
+          outfit.variable,
           bodoni.variable,
           archivo.variable,
           archivoBlack.variable,

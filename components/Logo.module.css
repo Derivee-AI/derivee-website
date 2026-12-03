@@ -1,0 +1,25 @@
+.logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.22em;
+  color: var(--bone);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.mark {
+  flex: none;
+  width: 0.91em;
+  height: 0.86em;
+}
+
+.bar {
+  fill: var(--brass);
+}
+
+.word {
+  font-family: var(--font-outfit), var(--font-geist), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1;
+}

@@ -60,7 +60,8 @@ Drag `derivee-netlify.zip` into [Netlify Drop](https://app.netlify.com/drop). No
 - `app/layout.tsx` - fonts, metadata, theme
 - `app/opengraph-image.png`, `app/twitter-image.png` - social cards
 - `app/icon.png`, `app/apple-icon.png`, `app/favicon.ico` - icons
-- `public/brand/` - supplied logo files
+- `components/Logo.tsx` - logo and mark
+- `public/brand/` - the mark as SVG
 - `public/images/` - Lagos photography
 - `public/comps/` - screenshots and comparison sheet
 
@@ -68,7 +69,7 @@ Drag `derivee-netlify.zip` into [Netlify Drop](https://app.netlify.com/drop). No
 
 - Palette: black `#08090B`, brass `#D4A249`, off-white `#F6F5F1`.
 - Display type is Source Serif 4; interface text is Geist and Geist Mono.
-- The logo files in `public/brand/` are the supplied PNGs. Swap in the final SVG brand kit when it arrives.
+- The logo is the Tangent mark (ring and brass bar) with the wordmark set in Outfit 600. `components/Logo.tsx` draws it; `public/brand/` holds the mark as SVG.
 - The order book is explicitly labelled illustrative. It is not market data.
 - The cNGN mark is a text lockup. Replace it only when the official asset and approved wording are available.
 - No AUM, returns, licences, team, or partner claims are published.

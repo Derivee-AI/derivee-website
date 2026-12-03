@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { Arrow } from "@/components/Arrow";
 import styles from "./not-found.module.css";
 
@@ -16,14 +16,7 @@ export default function NotFound() {
 
       <header className={styles.header}>
         <Link href="/" className={styles.brand} aria-label="Derivée home">
-          <Image
-            src="/brand/derivee-white.png"
-            alt="Derivée"
-            width={549}
-            height={173}
-            priority
-            className={styles.logo}
-          />
+          <Logo className={styles.logo} />
           <span className={styles.city}>LAGOS</span>
         </Link>
         <span className={styles.meta}>404 / Off book</span>

@@ -43,8 +43,7 @@
 }
 
 .logo {
-  width: auto;
-  height: 27px;
+  font-size: 27px;
 }
 
 .city {
@@ -184,7 +183,7 @@
   }
 
   .logo {
-    height: 24px;
+    font-size: 24px;
   }
 
   .city {

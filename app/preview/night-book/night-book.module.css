@@ -50,8 +50,7 @@
 }
 
 .logo {
-  width: auto;
-  height: 27px;
+  font-size: 27px;
   filter: drop-shadow(0 0 18px rgba(246, 245, 241, 0.08));
 }
 
@@ -520,7 +519,7 @@
   }
 
   .logo {
-    height: 24px;
+    font-size: 24px;
   }
 
   .title {

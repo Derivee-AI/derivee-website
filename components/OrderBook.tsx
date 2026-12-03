@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Mark } from "@/components/Logo";
 import styles from "./OrderBook.module.css";
 
 const levels = [
@@ -25,14 +25,7 @@ export function OrderBook() {
       role="img"
       aria-label="Illustrative USD/NGN order book. Bid sizes are on the left, offer sizes on the right. Not a live quote."
     >
-      <Image
-        src="/brand/derivee-mark-white.png"
-        alt=""
-        width={168}
-        height={169}
-        className={styles.watermark}
-        aria-hidden="true"
-      />
+      <Mark className={styles.watermark} />
 
       <div className={styles.top}>
         <div>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { Arrow } from "@/components/Arrow";
 import styles from "./preview.module.css";
 
@@ -52,14 +52,7 @@ export default function PreviewIndexPage() {
 
       <header className={styles.header}>
         <div className={styles.brand}>
-          <Image
-            src="/brand/derivee-white.png"
-            alt="Derivée"
-            width={549}
-            height={173}
-            priority
-            className={styles.logo}
-          />
+          <Logo className={styles.logo} />
         </div>
         <span className={styles.meta}>Hero comps / internal review</span>
       </header>
@@ -91,13 +84,7 @@ export default function PreviewIndexPage() {
             </div>
             <div className={styles.preview}>
               {comp.logo ? (
-                <Image
-                  src="/brand/derivee-white.png"
-                  alt=""
-                  width={549}
-                  height={173}
-                  className={styles.previewLogo}
-                />
+                <Logo className={styles.previewLogo} decorative />
               ) : (
                 <span className={styles.previewWord}>DERIVÉE</span>
               )}
