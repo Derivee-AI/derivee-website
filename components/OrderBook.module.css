@@ -33,6 +33,7 @@
   bottom: -12%;
   width: min(42%, 290px);
   height: auto;
+  color: var(--bone);
   opacity: 0.035;
   filter: grayscale(1);
   pointer-events: none;

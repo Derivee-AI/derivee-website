@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { Arrow } from "@/components/Arrow";
 import { LagosClock } from "@/components/LagosClock";
 import { OrderBook } from "@/components/OrderBook";
@@ -21,14 +21,7 @@ export default function NightBookPage() {
 
       <header className={styles.header}>
         <Link href="/preview" className={styles.brand} aria-label="Derivée preview home">
-          <Image
-            src="/brand/derivee-white.png"
-            alt="Derivée"
-            width={549}
-            height={173}
-            priority
-            className={styles.logo}
-          />
+          <Logo className={styles.logo} />
           <span className={styles.brandCity}>LAGOS</span>
         </Link>
 

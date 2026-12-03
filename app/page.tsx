@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "@/components/Arrow";
+import { Logo } from "@/components/Logo";
 import { LagosClock } from "@/components/LagosClock";
 import { OrderBook } from "@/components/OrderBook";
 import styles from "./home.module.css";
@@ -18,14 +19,7 @@ export default function HomePage() {
 
       <header className={styles.header}>
         <Link href="/" className={styles.brand} aria-label="Derivée home">
-          <Image
-            src="/brand/derivee-white.png"
-            alt="Derivée"
-            width={549}
-            height={173}
-            priority
-            className={styles.logo}
-          />
+          <Logo className={styles.logo} />
           <span className={styles.brandCity}>LAGOS</span>
         </Link>
 
@@ -48,8 +42,11 @@ export default function HomePage() {
       <section className={styles.hero} aria-labelledby="home-title">
         <div className={styles.copy}>
           <h1 id="home-title" className={styles.title}>
-            <span>Pricing</span> <span>Naira</span>{" "}
-            <span className={styles.accent}>risk.</span>
+            <span>Derivatives</span>
+            <span className={styles.divider}> | </span>
+            <span>Money Markets</span>
+            <span className={styles.divider}> | </span>
+            <span className={styles.accent}>Multi Asset Funds</span>
           </h1>
 
           <p className={styles.sub}>
@@ -147,13 +144,7 @@ export default function HomePage() {
 
       <footer className={styles.footer}>
         <div className={styles.footerTop}>
-          <Image
-            src="/brand/derivee-white.png"
-            alt="Derivée"
-            width={549}
-            height={173}
-            className={styles.footerLogo}
-          />
+          <Logo className={styles.footerLogo} />
           <div className={styles.footerMeta}>
             <a href="mailto:hello@derivee.xyz">hello@derivee.xyz</a>
             <span>© 2026 Derivée</span>
